@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Práticas sustentáveis</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCampo - Práticas Sustentáveis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>EcoCampo</h1>
+        <p>Sustentabilidade e Tecnologia para o Meio Ambiente</p>
+    </header>
+
+    <main>
+        <nav class="tabs-container">
+            <button class="tab-btn active" onclick="openTab(event, 'energia')">Energias Renováveis</button>
+            <button class="tab-btn" onclick="openTab(event, 'agua')">Consumo de Água</button>
+            <button class="tab-btn" onclick="openTab(event, 'residuos')">Gestão de Resíduos</button>
+        </nav>
+
+        <section class="content-container">
+            
+            <div id="energia" class="tab-content active">
+                <h2>Energias Renováveis no Campo</h2>
+                <p>A transição para fontes de energia limpa é fundamental para reduzir a pegada de carbono no setor agrícola e rural.</p>
+                <ul>
+                    <li><strong>Energia Solar:</strong> Instalação de painéis fotovoltaicos para alimentar sistemas de irrigação e cercas elétricas.</li>
+                    <li><strong>Biomassa:</strong> Utilização de restos orgânicos e dejetos de animais para a produção de biogás.</li>
+                    <li><strong>Energia Eólica:</strong> Aerogeradores de pequeno porte para captação de vento em áreas abertas.</li>
+                </ul>
+            </div>
+
+            <div id="agua" class="tab-content">
+                <h2>Uso Eficiente da Água</h2>
+                <p>A água é um recurso precioso. Adotar técnicas de manejo inteligente evita o desperdício e garante a produção a longo prazo.</p>
+                <ul>
+                    <li><strong>Irrigação por Gotejamento:</strong> Libera água diretamente na raiz da planta, reduzindo a evaporação em até 60%.</li>
+                    <li><strong>Captação de Água da Chuva:</strong> Cisternas e reservatórios para armazenar a água pluvial e usá-la na limpeza ou rega.</li>
+                    <li><strong>Manejo de Solo:</strong> Técnicas como o plantio direto ajudam a reter a umidade natural da terra.</li>
+                </ul>
+            </div>
+
+            <div id="residuos" class="tab-content">
+                <h2>Gestão de Resíduos e Solo</h2>
+                <p>O descarte correto e a reciclagem de materiais protegem os lençóis freáticos e mantêm o solo fértil.</p>
+                <ul>
+                    <li><strong>Compostagem:</strong> Transformação de restos de alimentos e palhadas em adubo orgânico rico em nutrientes.</li>
+                    <li><strong>Logística Reversa:</strong> Devolução correta de embalagens de defensivos agrícolas para evitar a contaminação do solo.</li>
+                    <li><strong>Rotação de Culturas:</strong> Alternar as espécies plantadas para recuperar os nutrientes do solo naturalmente.</li>
+                </ul>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EcoCampo - Práticas para um Futuro Sustentável</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
